@@ -1,0 +1,21 @@
+# data and outputs
+*.fa
+*.fasta
+*.fai
+*.gff
+*.gff3
+*.gz
+*.gfa
+*.gaf
+*.og
+*.bed
+*.tsv
+*.csv
+*.pdf
+*.png
+data/
+work/
+outputs/
+.Rhistory
+.RData
+__pycache__/
